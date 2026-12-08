@@ -148,9 +148,10 @@ section{padding:6rem 0}
 /* sobre */
 .about{background:#fff}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4.5rem;align-items:center}
-.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
-.about-photos .photo:first-child{aspect-ratio:3/4;grid-row:span 2}
-.about-photos .photo{aspect-ratio:1/1}
+.about-grid>*{min-width:0}
+.about-photos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:1.2rem;width:100%;overflow:hidden}
+.about-photos .photo{aspect-ratio:1/1;height:auto;min-width:0}
+.about-photos .photo:first-child{grid-column:1/-1;aspect-ratio:16/9}
 .pillars{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}
 .pillar{display:flex;gap:.9rem;align-items:flex-start;padding:1.1rem;border-radius:16px;background:var(--bg)}
 .pillar svg{width:24px;height:24px;color:var(--accent);flex-shrink:0;margin-top:2px}
